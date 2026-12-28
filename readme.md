@@ -13,11 +13,27 @@ I'm interested in building practical AI solutions and exploring how intelligent 
 - Human-AI Interaction
 - Trustworthy and Interpretable AI
 
-### 🛠️ Technical Skills
-- **Languages:** Python, SQL
-- **Machine Learning:** Scikit-learn, Regression, Random Forest, Gradient Boosting, LightGBM
-- **Data Analysis:** Pandas, NumPy, Data Preprocessing, EDA
-- **Tools:** Jupyter Notebook, VS Code, Git, GitHub, Streamlit
+### 🛠️ Technical Skills & Tools
+
+**Programming Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Machine Learning & Data Science**
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge)
+
+**Development Tools**
+
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ### 🚀 Featured Projects
 
@@ -41,9 +57,11 @@ I'm interested in building practical AI solutions and exploring how intelligent 
 - Exploring interpretable AI and feature attribution.
 
 ### 🎯 Current Focus
+
 Exploring Explainable AI and Human-in-the-Loop systems to understand how AI makes decisions and how humans can interpret, guide and control them.
 
 ### 🤝 Let's Connect
+
 Interested in AI research, machine learning projects and academic collaboration.
 
 ⭐ *Learning, researching, and building intelligent systems.*
